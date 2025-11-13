@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gutenbergova Biblija</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: #1a1a1a;
+            color: #cccccc;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .content {
+            max-width: 800px;
+            padding: 40px;
+            text-align: justify;
+        }
+        h1 {
+            color: #ffcc00;
+            text-align: center;
+            font-weight: bold;
+        }
+        h2 {
+            color: #ffffff;
+            font-weight: bold;
+            font-style: italic;
+            margin-top: 40px;
+            text-align: center;
+        }
+        p {
+            line-height: 1.7;
+            font-size: 18px;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        /* Liste */
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        ul li {
+            list-style-type: disc;
+            margin-bottom: 5px;
+        }
+        ol li {
+            list-style-type: upper-alpha;
+            margin-bottom: 5px;
+        }
+        /* Inline elementi */
+        .highlight {
+            font-weight: bold;
+            color: #ffcc00;
+        }
+        .italic {
+            font-style: italic;
+        }
+        .subscript {
+            vertical-align: sub;
+            font-size: smaller;
+        }
+        .superscript {
+            vertical-align: super;
+            font-size: smaller;
+        }
+        /* Float box (ostaje na stranici) */
+        .float-box {
+            float: right;
+            width: 200px;
+            margin: 0 0 15px 15px;
+            padding: 10px;
+            background-color: #2a2a2a;
+            border: 1px solid #555;
+            font-size: 16px;
+        }
+        /* Clear float */
+        .clear {
+            clear: both;
+        }
+        /* Pretplata / interakcija */
+        .subscribe-box {
+            background-color: #2a2a2a;
+            padding: 15px;
+            margin-top: 20px;
+            border: 1px solid #555;
+        }
+        .subscribe-box input[type="email"] {
+            padding: 5px;
+            width: 70%;
+            margin-right: 5px;
+            border: 1px solid #777;
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+        .subscribe-box button {
+            padding: 5px 10px;
+            border: none;
+            background-color: #ffcc00;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* --------------------------- */
+        /* NAJJEDNOSTAVNIJA TABLICA   */
+        /* --------------------------- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        th, td {
+            border: 1px solid #777;
+            padding: 8px;
+        }
+
+        thead {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Gutenbergova Biblija</h1>
+        <p>
+            Gutenbergova Biblija, tiskana oko <span class="highlight">1455. godine</span> u Mainzu, smatra se prvim velikim djelom izrađenim pomoću tiskarskog stroja s pokretnim slovima.
+            Johannes Gutenberg, njemački izumitelj, razvio je tehniku koja je omogućila bržu i precizniju reprodukciju pisanih tekstova.
+        </p>
+        <div class="float-box">
+            Najvažniji detalji: <br>
+            - Godina: 1455 <br>
+            - Retci po stranici: 42 <br>
+            - Ukupno stranica: 1282
+        </div>
+        <p>
+            Prije ovog izuma, knjige su se izrađivale ručno, što je zahtijevalo mnogo vremena i bilo skupo. Tiskarski stroj omogućio je širenje znanja i obrazovanja širom Europe.
+        </p>
+
+        <h2>Povijesna važnost</h2>
+        <p>
+            Gutenbergova Biblija označava početak moderne tiskarske industrije i širenja pismenosti. Ključni utjecaji uključuju:
+        </p>
+        <ul>
+            <li>Dostupnost knjiga široj javnosti</li>
+            <li>Povećanje pismenosti i obrazovanja</li>
+            <li>Širenje znanja i znanstvenih otkrića</li>
+        </ul>
+        <div class="clear"></div>
+
+        <h2>Struktura Biblije</h2>
+        <p>
+            Biblija je tiskana u dva volumena s ukupno oko <span class="highlight">1282 stranice</span>. Stranice su raspoređene u <sub>42 retka</sub> po stranici, a slova su u gotičkom stilu karakterističnom za to vrijeme.
+        </p>
+        <p>
+            Neki primjerci tiskani su na pergamentu, što ih čini posebno rijetkima i vrijednima.
+        </p>
+
+        <h2>Zanimljivosti</h2>
+        <ol>
+            <li>Početna slova bila su <em>ručno oslikana</em>, čime su primjerci zadržali izgled rukopisnih knjiga.</li>
+            <li>Gutenbergov izum tiska označio je temelj <strong>modernog informacijskog društva</strong>.</li>
+            <li>Mnogi povjesničari smatraju da je njegov izum pokretač Renesanse.</li>
+        </ol>
+
+        <div class="subscribe-box">
+            <form>
+                <label for="email">Pretplatite se na novosti:</label><br>
+                <input type="email" id="email" name="email" placeholder="Unesite svoj email">
+                <button type="submit">Pošalji</button>
+            </form>
+        </div>
+
+        <!-- --------------------------- -->
+        <!--     TABLICA (ZADATAK)       -->
+        <!-- --------------------------- -->
+        <h2>Tablica o Gutenbergovoj Bibliji</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="3">Osnovni podaci</th>
+                </tr>
+                <tr>
+                    <th>Kategorija</th>
+                    <th>Vrijednost</th>
+                    <th>Dodatno</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Godina tiskanja</td>
+                    <td>1455</td>
+                    <td rowspan="2">Pomična slova</td>
+                </tr>
+                <tr>
+                    <td>Mjesto</td>
+                    <td>Mainz</td>
+                </tr>
+                <tr>
+                    <td>Broj primjeraka</td>
+                    <td>49</td>
+                    <td>Rijetko djelo</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+</body>
+</html>
